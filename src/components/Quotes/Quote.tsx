@@ -210,7 +210,7 @@ function Products({ quote }: ProductsProps) {
                 <TableCell align="right">{row.quantity}</TableCell>
                 <TableCell align="right">{formatEuro(row.price)}</TableCell>
                 <TableCell align="right">
-                  {formatClp(row.price * euroToClp)}
+                  {formatClp(row.price * row.quantity * euroToClp)}
                 </TableCell>
               </TableRow>
             ))}
